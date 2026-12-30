@@ -35,6 +35,6 @@ What decides which way the word *natural* cuts?
 
 ## What would you assign?
 
-[Read the syllabi and assignments](gender-studies/README.md) from 21 institutions. In [a Michigan topology course](gender-studies/compare.md#who-did-the-work), Duchin’s essay was optional. In [MIT’s history of gender and sexuality](gender-studies/courses/mit-wgs110j-2024.md#mit-wgs110j-2024-r050), the Boston collective’s preface to *Our Bodies, Ourselves* appears the same week as Angela Davis on housework.
+[Read the syllabi and assignments](gender-studies/README.md) from 35 institutions. In [a Michigan topology course](gender-studies/compare.md#who-did-the-work), Duchin’s essay was optional. [Toronto students](gender-studies/courses/toronto-mat193-2022.md#student-work) used university records to reconstruct the stories of women who worked there. In [MIT’s history of gender and sexuality](gender-studies/courses/mit-wgs110j-2024.md#mit-wgs110j-2024-r050), the Boston collective’s preface to *Our Bodies, Ourselves* appears the same week as Angela Davis on housework.
 
 [Can a camera ask permission?](gender-studies/compare.md#a-camera-you-can-refuse) At Parsons, students build a camera and then revise their own code. What would change if the programming language itself had to account for the person in front of the camera?
