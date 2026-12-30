@@ -6,13 +6,19 @@ On page 20 of [*The sexual politics of genius*](https://github.com/bl4ckb4ll/pap
 
 What would a biography of a mathematician look like if it accounted for time as carefully as that?
 
+## Reading notes
+
+- [Moon Duchin on mathematical genius](moon-duchin.md) follows the argument through the original accounts of Kovalevskaia, Galois and Julia Robinson.
+- [Nina Power in conversation](nina-power.md) gives the timestamps, including Kaschuta’s account of recording the episode away from her newborn.
+- [Having a female body](second-wave.md) takes up the argument over care and dependence, then follows a hiking party across a stream and a coven onto Wall Street.
+
 ## A person of genius
 
 You can encounter a piece of mathematics so surprising that you wonder how anyone could have thought of it. Duchin wants to preserve that sense of astonishment. How do we get from there to knowing what kind of person could have done it?
 
-Consider two accounts of **the same mathematician**, Sonya Kovalevskaia. In E. T. Bell’s telling, her marriage explains why she interrupts her work. Her teacher Weierstrass gets the credit for setting her straight again. Don Kennedy wants to accord her full mathematical powers and speculates that she may never have experienced sexual arousal. For all their differences, both accounts have trouble accommodating a woman with a sexual life and mathematical initiative. Read pp. 3–4 and 29 together.
+Consider two accounts of **the same mathematician**, Sonya Kovalevskaia. In E. T. Bell’s telling, her marriage explains why she interrupts her work. Bell also calls her a born mathematician. She travels to Berlin before her teacher Weierstrass has even replied to her letter, but Bell imagines that a lecture from him explains her renewed determination. Don Kennedy wants to accord her full mathematical powers and speculates that she may never have experienced sexual arousal. For all their differences, both accounts have trouble accommodating a woman with a sexual life and mathematical initiative. Read pp. 3–4 and 29 together.
 
-Then turn back to pp. 24–26. In Duchin’s account, Hans Eysenck takes his mathematicians from Bell and drops even Kovalevskaia from the count. By now an author’s decision about how to tell a story looks like a finding about the distribution of a mental capacity.
+Then turn back to pp. 24–26. Hans Eysenck cites Bell’s book and reports [a count of zero women](moon-duchin.md#when-the-list-becomes-the-definition) among the leading mathematicians. By now an author’s decision about how to tell a story looks like a finding about the distribution of a mental capacity.
 
 ## What does it mean to have a female body?
 
