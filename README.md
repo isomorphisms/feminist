@@ -32,3 +32,9 @@ The Boston course returns to a problem Duchin would recognize. In “Post Partum
 Calling a mathematician born to his work can give him a claim on other people’s time. Calling a mother born to hers can make it hard to explain why she needs an hour off.
 
 What decides which way the word *natural* cuts?
+
+## What would you assign?
+
+[Read the syllabi and assignments](gender-studies/README.md) from 21 institutions. In [a Michigan topology course](gender-studies/compare.md#who-did-the-work), Duchin’s essay was optional. In [MIT’s history of gender and sexuality](gender-studies/courses/mit-wgs110j-2024.md#mit-wgs110j-2024-r050), the Boston collective’s preface to *Our Bodies, Ourselves* appears the same week as Angela Davis on housework.
+
+[Can a camera ask permission?](gender-studies/compare.md#a-camera-you-can-refuse) At Parsons, students build a camera and then revise their own code. What would change if the programming language itself had to account for the person in front of the camera?
