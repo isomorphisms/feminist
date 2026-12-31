@@ -33,6 +33,12 @@ Calling a mathematician born to his work can give him a claim on other people’
 
 What decides which way the word *natural* cuts?
 
+## Feminist philosophy
+
+Two people agree to divide the housework equally. After several fights one of them proposes hiring a woman to do half. [Which half?](philosophy/labor.md)
+
+[Eight chapters of readings](philosophy/README.md) follow arguments about marriage, schooling, the body, pregnancy, work, desire, solidarity and knowledge. [Find an author or text](philosophy/by-author.md) for the passages and examples of where they turn up on a syllabus.
+
 ## What would you assign?
 
 [Read the syllabi and assignments](gender-studies/README.md) from 47 institutions or [look up a reading by title](gender-studies/titles/README.md). In [a Michigan topology course](gender-studies/compare.md#who-did-the-work), Duchin’s essay was optional. [Toronto students](gender-studies/courses/toronto-mat193-2022.md#student-work) used university records to reconstruct the stories of women who worked there. In [MIT’s history of gender and sexuality](gender-studies/courses/mit-wgs110j-2024.md#mit-wgs110j-2024-r050), the Boston collective’s preface to *Our Bodies, Ourselves* appears the same week as Angela Davis on housework.
