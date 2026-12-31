@@ -4,11 +4,11 @@ A man tells a woman in the middle of a philosophical discussion that she thinks 
 
 ## Who in the room has glands?
 
-Start with the [introduction to *The Second Sex*](https://newuniversityinexileconsortium.org/wp-content/uploads/2021/07/Simone-de-Beauvoir-The-Second-Sex-Jonathan-Cape-1956.pdf) (1949), pp. 14–17 in H. M. Parshley’s English translation, reprinted in London in 1956. The apparent absurdity of bringing up the man’s glands does some work for Beauvoir. Both speakers have bodies. Only one has the authority to decide when a body is relevant to the conversation.
+Start with the [introduction to *The Second Sex*](https://newuniversityinexileconsortium.org/wp-content/uploads/2021/07/Simone-de-Beauvoir-The-Second-Sex-Jonathan-Cape-1956.pdf#page=13) (1949), pp. 14–17 in H. M. Parshley’s English translation, reprinted in London in 1956. In the [French text](https://media.electre-ng.com/extraits/extrait-id/3e04c6d321df9021587feb2ef51520fdf3758c170410a65dc7502003207a622a.pdf#page=13) she is said to think with her glands. He forgets his hormones and testicles. Parshley repeats *glands* for both speakers. [Constance Borde and Sheila Malovany-Chevallier](https://www.hansrajcollege.ac.in/hCPanel/uploads/elearning/elearning_document/1949_simone-de-beauvoir-the-second-sex.pdf#page=25) repeat *hormones* (PDF p. 25). The apparent absurdity of bringing up the man’s anatomy does some work for Beauvoir. Both speakers have bodies. Only one has the authority to decide when a body is relevant to the conversation.
 
 Being somebody else’s Other need not confer a lasting disadvantage. Travel across a border and see how quickly the person accustomed to thinking of the neighbours as foreigners becomes a foreigner himself. Beauvoir wants to explain why the positions in her philosophical conversation resist this ordinary reversal.
 
-The [online transcription](https://www.marxists.org/reference/subject/ethics/de-beauvoir/2nd-sex/introduction.htm) has the exchange about glands. Return to the printed edition for the footnote on Emmanuel Lévinas. To say that woman is a mystery invites a question. A mystery to whom? Put the observer back into the sentence and we have learned something about his experience. What entitles us to treat his difficulty understanding her as a property of her existence?
+The [online transcription](https://www.marxists.org/reference/subject/ethics/de-beauvoir/2nd-sex/introduction.htm) has the exchange about glands. Read Beauvoir’s note on Emmanuel Lévinas on p. 16 n. 1 in Parshley, pp. 14–15 n. 1 in French, or PDF p. 38 n. 3 in Borde and Malovany-Chevallier. To say that woman is a mystery invites a question. A mystery to whom? Put the observer back into the sentence and we have learned something about his experience. What entitles us to treat his difficulty understanding her as a property of her existence?
 
 ## How strong would a woman have to be?
 
@@ -42,11 +42,11 @@ Hanisch could grant that someone has escaped particular obligations and still as
 
 ## Who decides when the performance is over?
 
-Judith Butler puts a spectator in two seats, one in a theatre and one on a bus. In [“Performative Acts and Gender Constitution”](https://www.amherst.edu/system/files/media/1650/butler_performative_acts.pdf) (1988), pp. 527–528, the same person whose appearance on stage drew applause can provoke fear or violence sitting beside the spectator on the journey home. [Journal record](https://www.jstor.org/stable/3207893).
+In [“Performative Acts and Gender Constitution”](https://web.stanford.edu/~eckert/Courses/l1562018/Readings/Butler1988#page=10) (1988), p. 527, Judith Butler compares the applause a performer might receive on stage with the fear or violence the same person might provoke sitting beside someone on a bus. [Journal record](https://www.jstor.org/stable/3207893).
 
-The theatre supplies a way to enjoy a challenge to one’s convictions about gender without having to revise them. The spectator can reserve judgement about what is real until the curtain falls. On the bus that permission has expired. What would it take to establish that one passenger’s appearance expresses a real gender and the other passenger’s only imitates one?
+A theatrical convention supplies a way to enjoy a challenge to one’s convictions about gender without having to revise them. The spectator can reserve judgement about what is real until the curtain falls. Butler allows that some theatre sets out to break this convention. On the bus the spectator has no such assurance. What would it take to establish that one passenger’s appearance expresses a real gender and the other passenger’s only imitates one?
 
-Return to pp. 519–522. Butler argues that the repeated acts we take as evidence of a stable identity help bring that apparent stability into being. There is a danger in picturing an actor selecting a role. It lets us imagine all the alternatives available at no cost to somebody who already exists quite independently of them. The threat on the bus is part of the explanation of why such similar acts keep getting repeated.
+Return to pp. 519–522. Butler argues that the repeated acts we take as evidence of a stable identity help bring that apparent stability into being. On p. 528 there is a danger in picturing an actor selecting a role. It lets us imagine all the alternatives available at no cost to somebody who already exists quite independently of them. The threat on the bus is part of the explanation of why such similar acts keep getting repeated.
 
 ## Where can you sit down in a supermarket?
 

@@ -26,7 +26,7 @@ How did the examiner establish his adequacy? Koedt asks marriage manuals to take
 
 Then read the section *Women Who Say They Have Vaginal Orgasms*. Koedt advances her own universal account of the source of orgasm. How does she handle testimony that appears to contradict it? A woman can accurately report when she felt something while misidentifying its cause. She might also have an interest in persuading her partner that she felt it. Koedt recounts cases of women pretending pleasure to protect a man’s pride or to bring an encounter to an end.
 
-Those possibilities explain why some reports could mislead. How would we recognize a report that ought to make Koedt revise her account? What answer could Caprio give to the same question?
+Those possibilities explain why some reports could mislead. How would we recognize a report that ought to make Koedt revise her account? What answer could Caprio give to the same question? [Nancy Tuana takes issue with Koedt’s classification](knowledge.md#how-many-ways-can-knowledge-be-missing).
 
 ## Can pleasure teach somebody what she wants?
 
