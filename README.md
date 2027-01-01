@@ -1,5 +1,13 @@
 # Feminist
 
+[**What would a feminist programming language be?**](programming/README.md)
+
+One reason to collect these writings is to find out what different feminisms have added to philosophy. Sometimes the change comes in what we think needs explaining. Take two households with identical incomes. [Who gets the money?](programming/household.md) By the time somebody writes a function of household income, a live dispute about economic behavior may already have been decided by the choice of its argument.
+
+We’re looking for places where reading a particular author would give us cause to reopen a decision about a programming language. [A designer’s recollection, a learner’s answer and a change to equality](programming/forty-two.md) are each evidence of a different kind.
+
+## Whose time went into the work?
+
 On page 20 of [*The sexual politics of genius*](https://github.com/bl4ckb4ll/papers-we-love/blob/395b2a1ed5ab964f07f1a1eb29311155125e2d08/mathematics/moon%20duchin%20on%20female%20genius.pdf), Moon Duchin asks what happens to a mathematician’s reputation if you can see how the work was done. Two pages later she describes Jane Hawking giving up her own academic aspirations to look after Stephen Hawking and their children.
 
 [Jane Hawking tells a different story.](https://www.thenationalnews.com/arts-culture/dr-jane-hawking-her-own-theory-on-it-all-1.711357) It took her nearly twelve years to finish her doctorate in medieval Spanish poetry. She finished the work two days before her third child was born. Playing with the children, she felt she ought to be working. Working, she felt she ought to be playing with the children.
